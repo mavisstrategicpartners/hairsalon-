@@ -30,7 +30,7 @@ export async function GET(request: NextRequest, ctx: RouteContext<'/api/orders/[
     const { data, error } = await admin
       .from('orders')
       .select(
-        'order_number, customer_name, customer_email, items, subtotal, shipping, total, status, payment_method, payment_status, created_at'
+        'order_number, customer_name, customer_email, customer_address, customer_city, customer_postal_code, items, subtotal, shipping, total, status, payment_method, payment_status, created_at'
       )
       .eq('order_number', orderNumber)
       .maybeSingle()
@@ -57,6 +57,9 @@ export async function GET(request: NextRequest, ctx: RouteContext<'/api/orders/[
     return jsonOk({
       order_number: data.order_number,
       customer_name: data.customer_name,
+      customer_address: data.customer_address,
+      customer_city: data.customer_city,
+      customer_postal_code: data.customer_postal_code,
       items,
       subtotal: data.subtotal,
       shipping: data.shipping,

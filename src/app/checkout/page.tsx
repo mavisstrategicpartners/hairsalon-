@@ -1,4 +1,5 @@
 import { getBankDetails } from '@/lib/commerce/bank'
+import { getPayfastConfig } from '@/lib/payfast/config'
 import { CheckoutForm } from './CheckoutForm'
 
 /**
@@ -8,6 +9,13 @@ import { CheckoutForm } from './CheckoutForm'
  */
 export const dynamic = 'force-dynamic'
 
-export default function CheckoutPage() {
-  return <CheckoutForm bank={getBankDetails()} />
+export default async function CheckoutPage({ searchParams }: PageProps<'/checkout'>) {
+  const { payment } = await searchParams
+  return (
+    <CheckoutForm
+      bank={getBankDetails()}
+      payfastEnabled={getPayfastConfig() !== null}
+      payfastCancelled={payment === 'cancelled'}
+    />
+  )
 }

@@ -4,7 +4,7 @@ export type ProductCategory = (typeof PRODUCT_CATEGORIES)[number]
 export const ORDER_STATUSES = ['pending', 'processing', 'paid', 'shipped', 'delivered'] as const
 export type OrderStatus = (typeof ORDER_STATUSES)[number]
 
-export const PAYMENT_METHODS = ['eft'] as const
+export const PAYMENT_METHODS = ['eft', 'payfast'] as const
 export type PaymentMethod = (typeof PAYMENT_METHODS)[number]
 
 export const PAYMENT_STATUSES = ['pending', 'completed'] as const

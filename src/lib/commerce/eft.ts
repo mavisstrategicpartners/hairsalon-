@@ -15,6 +15,8 @@ export type PlacedOrder = {
   id: string
   order_number: string
   customer_name: string
+  /** Only kept for PayFast orders, to look up the confirmed payment status. */
+  customer_email?: string
   customer_address: string | null
   customer_city: string | null
   customer_postal_code: string | null
@@ -33,10 +35,10 @@ export type PlacedOrder = {
 export const LAST_ORDER_STORAGE_KEY = 'biana:last-order'
 
 /**
- * The confirmation page reads the order the API returned rather than fetching
- * by order number. Order numbers are sequential, so GET /api/orders/[number]
- * also demands the customer's email; straight after checkout we already have
- * the authoritative figures and need neither.
+ * Checkout writes the order here, on the origin the shopper is using, just
+ * before the browser leaves for PayFast. sessionStorage does not follow a
+ * return URL on a different origin. The confirmation page uses this copy when
+ * it is present, and otherwise loads the order with the checkout email.
  */
 export function readStoredOrderJson(): string | null {
   try {
@@ -62,11 +64,23 @@ export function parseStoredOrder(
   }
 }
 
+/** Email from a saved order, including one whose number is not in the URL. */
+export function storedOrderEmail(raw: string | null | undefined): string | null {
+  if (!raw) return null
+  try {
+    const order = JSON.parse(raw) as PlacedOrder
+    const email = order?.customer_email?.trim()
+    return email || null
+  } catch {
+    return null
+  }
+}
+
 export function storeOrder(order: PlacedOrder) {
   try {
     window.sessionStorage.setItem(LAST_ORDER_STORAGE_KEY, JSON.stringify(order))
   } catch {
-    // Private browsing can refuse storage; the confirmation page then shows
-    // the "order not found" state and the customer still has their email.
+    // Private browsing can refuse storage. The confirmation page then asks
+    // for the checkout email and loads the order from the server.
   }
 }

@@ -31,6 +31,7 @@ export type OrderEmailResult = {
 
 const PAYMENT_METHOD_LABELS: Record<string, string> = {
   eft: 'EFT / bank transfer',
+  payfast: 'PayFast',
 }
 
 const formatMoney = (value: number) =>
