@@ -26,7 +26,7 @@ export function Footer() {
   return (
     <footer className="bg-[#c45e14] text-white">
       <div className="mx-auto grid max-w-[1400px] gap-12 px-6 py-16 sm:px-10 lg:grid-cols-12 lg:px-16">
-        <div className="lg:col-span-5">
+        <div className="lg:col-span-3">
           <Image
             src="/images/logo-biana-hair.jpg"
             alt="Biana Hair"
@@ -41,7 +41,7 @@ export function Footer() {
             Raw, single-donor hair and in-studio styling. Prices in Rand. Pay by EFT.
           </p>
         </div>
-        <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-7">
+        <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-9 lg:grid-cols-5">
           <div>
             <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-white/55">Shop</p>
             <ul className="mt-4 space-y-2 font-mono text-[11px] uppercase tracking-[0.16em] text-white/80">
@@ -76,6 +76,46 @@ export function Footer() {
                   </Link>
                 </li>
               ))}
+            </ul>
+          </div>
+          <div>
+            <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-white/55">
+              Customer Information
+            </p>
+            <ul className="mt-4 space-y-2 font-mono text-[11px] uppercase tracking-[0.16em] text-white/80">
+              <li>
+                <Link href="/terms-and-conditions" className="hover:text-white">
+                  Terms and Conditions
+                </Link>
+              </li>
+              <li>
+                <Link href="/privacy-policy" className="hover:text-white">
+                  Privacy Policy
+                </Link>
+              </li>
+              <li>
+                <Link href="/delivery-and-collection-policy" className="hover:text-white">
+                  Delivery and Collection Policy
+                </Link>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-white/55">
+              Customer Support
+            </p>
+            <ul className="mt-4 space-y-2 font-mono text-[11px] uppercase tracking-[0.16em] text-white/80">
+              <li>
+                <Link href="/returns-and-refunds-policy" className="hover:text-white">
+                  Returns and Refunds Policy
+                </Link>
+              </li>
+              <li>
+                <Link href="/cancellation-policy" className="hover:text-white">
+                  Cancellation Policy
+                </Link>
+              </li>
+              <li>Contact Us</li>
             </ul>
           </div>
         </div>
