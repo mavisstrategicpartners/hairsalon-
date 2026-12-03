@@ -93,7 +93,7 @@ const benefits = [
   },
   {
     title: 'Delivery you can trust',
-    body: 'EFT checkout. Delivered via PostNet in 2–4 working days.',
+    body: 'EFT checkout. Orders are processed in 1–7 working days. Delivery via PEP and Shoprite takes 2–7 working days after dispatch. Delivery fees start from R100, depending on order volume.',
   },
 ]
 

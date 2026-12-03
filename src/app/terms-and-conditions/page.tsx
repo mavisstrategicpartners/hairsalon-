@@ -19,8 +19,8 @@ export default function TermsAndConditionsPage() {
         <p className="text-base leading-relaxed [overflow-wrap:anywhere]">Registration number: 2026/636423/07</p>
         <p className="text-base leading-relaxed [overflow-wrap:anywhere]">Physical address: 46 Plein Street, corner Hoek Street, Johannesburg, 2000, South Africa</p>
         <p className="text-base leading-relaxed [overflow-wrap:anywhere]">Email: bmavuie@yahoo.com</p>
-        <p className="text-base leading-relaxed [overflow-wrap:anywhere]">Telephone: 083 670 2112 or 076 532 9843</p>
-        <p className="text-base leading-relaxed [overflow-wrap:anywhere]">Website: https://bianahairsalon.netlify.app/</p>
+        <p className="text-base leading-relaxed [overflow-wrap:anywhere]">Telephone: 083 670 2112, 076 532 9843 or 079 222 8318</p>
+        <p className="text-base leading-relaxed [overflow-wrap:anywhere]">Website: <a href="https://bianahair.co.za/" className="underline">https://bianahair.co.za/</a></p>
       </section>
 
       <section className="mt-8 space-y-4 border-t border-border pt-6">
@@ -71,7 +71,7 @@ export default function TermsAndConditionsPage() {
 
       <section className="mt-8 space-y-4 border-t border-border pt-6">
         <h2 className="text-balance font-display text-3xl font-semibold leading-tight">10. Customer enquiries and complaints</h2>
-        <p className="text-base leading-relaxed [overflow-wrap:anywhere]">For assistance with an order, product, booking, refund or complaint, contact us at bmavuie@yahoo.com or call 083 670 2112 or 076 532 9843. Please provide your order reference or proof of purchase and a description of the issue so that we can assist you. Nothing in these terms prevents customers from approaching an appropriate consumer protection body or exercising their legal remedies.</p>
+        <p className="text-base leading-relaxed [overflow-wrap:anywhere]">For assistance with an order, product, booking, refund or complaint, contact us at bmavuie@yahoo.com or call 083 670 2112, 076 532 9843 or 079 222 8318. Please provide your order reference or proof of purchase and a description of the issue so that we can assist you. Nothing in these terms prevents customers from approaching an appropriate consumer protection body or exercising their legal remedies.</p>
       </section>
 
       <section className="mt-8 space-y-4 border-t border-border pt-6">

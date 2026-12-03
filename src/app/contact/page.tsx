@@ -191,7 +191,7 @@ export default function ContactPage() {
         <div className="lg:col-span-5">
           <div className="border-b border-border py-8 first:pt-0">
             <h2 className="font-display text-3xl italic tracking-tight">Johannesburg</h2>
-            <p className="mt-1 text-[15px] text-muted-foreground">46 Plein Street</p>
+            <p className="mt-1 text-[15px] text-muted-foreground">46 Plein Street, corner Hoek Street, Johannesburg, 2000</p>
             <p className="mt-1 text-[15px] text-muted-foreground">Opposite Universal Church</p>
             <p className="label-mono mt-4 text-faint">Mon – Sat · 08:30 – 19:00</p>
             <p className="label-mono mt-1 text-faint">Sunday · 09:00 – 16:00</p>
@@ -216,10 +216,10 @@ export default function ContactPage() {
               076 532 9843
             </a>
             <a
-              href="mailto:info@bianahairsalon.com"
+              href="mailto:bmavuie@yahoo.com"
               className="block text-[15px] text-muted-foreground hover:text-foreground"
             >
-              info@bianahairsalon.com
+              bmavuie@yahoo.com
             </a>
           </div>
           <div className="border-b border-border py-8">
@@ -235,9 +235,10 @@ export default function ContactPage() {
           </div>
           <div className="py-8">
             <p className="label-mono text-faint">Business</p>
-            <p className="mt-3 text-[15px] text-muted-foreground">Biana HAIR (Pty) Ltd</p>
+            <p className="mt-3 text-[15px] text-muted-foreground">SHYENAS B AND N BEAUTY SALON PTY LTD</p>
+            <p className="text-[15px] text-muted-foreground">Registration number: 2026/636423/07</p>
             <p className="text-[15px] text-muted-foreground">Prices in ZAR, VAT included</p>
-            <p className="mt-2 text-[15px] text-muted-foreground">Pay by EFT. All orders are delivered via PostNet.</p>
+            <p className="mt-2 text-[15px] text-muted-foreground">Pay by EFT. Orders are processed in 1–7 working days. Delivery via PEP and Shoprite takes 2–7 working days after dispatch. Delivery fees start from R100, depending on order volume.</p>
           </div>
         </div>
 

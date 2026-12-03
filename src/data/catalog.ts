@@ -60,7 +60,7 @@ export const products: Product[] = [
     kind: 'service',
     image: '/images/products/service-voucher.webp',
     description:
-      'Professional wig installation in studio. Includes consultation and install. Redeem at 46 Plein Street, Johannesburg or 223 Central Street, Pretoria Central.',
+      'Professional wig installation in studio. Includes consultation and install. Redeem at 46 Plein Street, corner Hoek Street, Johannesburg, 2000 or 223 Central Street, Pretoria Central.',
     specs: [
       { label: 'Duration', value: '90 min' },
       { label: 'Redeem', value: 'Johannesburg or Pretoria studio' },
@@ -287,10 +287,10 @@ export const hairCareCopy =
   'Wash in cool water with a sulphate-free shampoo. Detangle from the ends up. Air-dry on a stand. Heat-style on a medium setting only, and store in a silk bag when not in use.'
 
 export const hairShippingCopy =
-  'Pay by EFT at checkout. We dispatch from Johannesburg in 1–2 working days. All orders are delivered via PostNet for a flat R120 fee, in 2–4 working days nationwide.'
+  'Pay by EFT at checkout. Orders are processed in 1–7 working days. Delivery via PEP and Shoprite takes 2–7 working days after dispatch. Delivery fees start from R100, depending on order volume.'
 
 export const serviceRedeemCopy =
-  'Vouchers are valid for 12 months. Redeem at 46 Plein Street, Johannesburg, or 223 Central Street, Central House, 3rd Floor, Salon 318, Pretoria Central. Bring your order confirmation. Book ahead so we can hold your chair.'
+  'Vouchers are valid for 12 months. Redeem at 46 Plein Street, corner Hoek Street, Johannesburg, 2000, or 223 Central Street, Central House, 3rd Floor, Salon 318, Pretoria Central. Bring your order confirmation. Book ahead so we can hold your chair.'
 
 export const instagramUrl = 'https://www.instagram.com/m.biana?igsi=dGI3NHNvZWJxNHhu'
 

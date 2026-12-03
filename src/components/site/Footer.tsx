@@ -115,14 +115,18 @@ export function Footer() {
                   Cancellation Policy
                 </Link>
               </li>
-              <li>Contact Us</li>
+              <li>
+                <Link href="/contact" className="hover:text-white">
+                  Contact Us
+                </Link>
+              </li>
             </ul>
           </div>
         </div>
       </div>
       <div className="border-t border-white/20">
         <div className="mx-auto flex max-w-[1400px] flex-col gap-2 px-6 py-5 font-mono text-[10px] uppercase tracking-[0.16em] text-white/65 sm:flex-row sm:justify-between">
-          <span>© {new Date().getFullYear()} Biana HAIR (Pty) Ltd</span>
+          <span>© {new Date().getFullYear()} SHYENAS B AND N BEAUTY SALON PTY LTD</span>
           <span>All prices in ZAR, VAT included</span>
         </div>
       </div>

@@ -83,7 +83,7 @@ function totalsHtml(order: OrderEmailOrder) {
       <td style="padding:8px 0;text-align:right;">${formatMoney(order.subtotal)}</td>
     </tr>
     <tr>
-      <td style="padding:8px 0;">PostNet delivery</td>
+      <td style="padding:8px 0;">PEP and Shoprite delivery</td>
       <td style="padding:8px 0;text-align:right;">${formatMoney(order.shipping)}</td>
     </tr>
     <tr>
@@ -192,7 +192,7 @@ export function buildCustomerEmail(order: OrderEmailOrder) {
       ${eftSectionHtml(order)}
 
       <p style="margin:32px 0 0;color:#6b6257;font-size:12px;">
-        Biana HAIR &middot; 46 Plein Street, Johannesburg &middot; 223 Central Street, Central House, Salon 318, Pretoria Central
+        Biana HAIR &middot; 46 Plein Street, corner Hoek Street, Johannesburg, 2000 &middot; 223 Central Street, Central House, Salon 318, Pretoria Central
       </p>
     </div>
   </body>
@@ -207,13 +207,13 @@ Your order
 ${itemRowsText(order.items)}
 
 Subtotal: ${formatMoney(order.subtotal)}
-PostNet delivery: ${formatMoney(order.shipping)}
+PEP and Shoprite delivery: ${formatMoney(order.shipping)}
 Total: ${formatMoney(order.total)}
 
 Payment method: ${paymentLabel}
 Payment status: ${paymentState}
 ${eftSectionText(order)}
-Biana HAIR - 46 Plein Street, Johannesburg | 223 Central Street, Central House, Salon 318, Pretoria Central`
+Biana HAIR - 46 Plein Street, corner Hoek Street, Johannesburg, 2000 | 223 Central Street, Central House, Salon 318, Pretoria Central`
 
   return { subject: `Biana HAIR — order ${order.order_number}`, html, text }
 }
@@ -273,7 +273,7 @@ Items
 ${itemRowsText(order.items)}
 
 Subtotal: ${formatMoney(order.subtotal)}
-PostNet delivery: ${formatMoney(order.shipping)}
+PEP and Shoprite delivery: ${formatMoney(order.shipping)}
 Total: ${formatMoney(order.total)}`
 
   return {

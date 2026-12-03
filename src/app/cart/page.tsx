@@ -106,7 +106,7 @@ export default function CartPage() {
               </ActionButton>
             )}
             <p className="mt-4 font-mono text-[10px] uppercase tracking-[0.16em] text-faint">
-              Delivered via PostNet · 2–4 working days
+              Delivered via PEP and Shoprite · 2–7 working days after dispatch
             </p>
           </div>
         </aside>

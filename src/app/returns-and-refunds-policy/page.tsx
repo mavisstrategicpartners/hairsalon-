@@ -55,7 +55,7 @@ export default function ReturnsAndRefundsPolicyPage() {
 
       <section className="mt-8 space-y-4 border-t border-border pt-6">
         <h2 className="text-balance font-display text-3xl font-semibold leading-tight">9. Contact information</h2>
-        <p className="text-base leading-relaxed [overflow-wrap:anywhere]">SHYENAS B AND N BEAUTY SALON PTY LTD<br />Registration number: 2026/636423/07<br />46 Plein Street, corner Hoek Street, Johannesburg, 2000<br />Telephone / SMS: 083 670 2112 or 076 532 9843<br />Email: bmavuie@yahoo.com</p>
+        <p className="text-base leading-relaxed [overflow-wrap:anywhere]">SHYENAS B AND N BEAUTY SALON PTY LTD<br />Registration number: 2026/636423/07<br />46 Plein Street, corner Hoek Street, Johannesburg, 2000<br />Telephone / SMS: 083 670 2112, 076 532 9843 or 079 222 8318<br />Email: bmavuie@yahoo.com</p>
       </section>
 
       <p className="mt-8 border-t border-border pt-5 text-sm">{"Biana Hair Salon  •  Returns, Refunds and Exchanges"}</p>

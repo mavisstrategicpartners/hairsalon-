@@ -20,7 +20,7 @@ export default function PrivacyPolicyPage() {
         <p className="text-base leading-relaxed [overflow-wrap:anywhere]">Physical address: 46 Plein Street, corner Hoek Street, Johannesburg, 2000, South Africa</p>
         <p className="text-base leading-relaxed [overflow-wrap:anywhere]">Privacy contact: Beatriz Mauvuie Pedro</p>
         <p className="text-base leading-relaxed [overflow-wrap:anywhere]">Email: bmavuie@yahoo.com</p>
-        <p className="text-base leading-relaxed [overflow-wrap:anywhere]">Telephone: 083 670 2112 or 076 532 9843</p>
+        <p className="text-base leading-relaxed [overflow-wrap:anywhere]">Telephone: 083 670 2112, 076 532 9843 or 079 222 8318</p>
       </section>
 
       <section className="mt-8 space-y-4 border-t border-border pt-6">
@@ -82,7 +82,7 @@ export default function PrivacyPolicyPage() {
 
       <section className="mt-8 space-y-4 border-t border-border pt-6">
         <h2 className="text-balance font-display text-3xl font-semibold leading-tight">12. Contact us</h2>
-        <p className="text-base leading-relaxed [overflow-wrap:anywhere]">For questions, concerns or requests relating to personal information, please contact Beatriz Mauvuie Pedro at bmavuie@yahoo.com or call 083 670 2112 or 076 532 9843.</p>
+        <p className="text-base leading-relaxed [overflow-wrap:anywhere]">For questions, concerns or requests relating to personal information, please contact Beatriz Mauvuie Pedro at bmavuie@yahoo.com or call 083 670 2112, 076 532 9843 or 079 222 8318.</p>
       </section>
 
       <p className="mt-8 border-t border-border pt-5 text-sm">{"Biana Hair Salon  •  Privacy Policy"}</p>

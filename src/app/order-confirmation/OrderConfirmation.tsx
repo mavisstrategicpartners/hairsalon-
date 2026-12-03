@@ -311,7 +311,7 @@ export function OrderConfirmation({
             <p className="eyebrow">Confirming payment</p>
             <p className="mt-6 text-sm text-black/60">
               {stoppedPolling
-                ? 'PayFast has not confirmed this payment yet. You will receive an email as soon as it does. If you were charged and hear nothing within an hour, contact info@bianahairsalon.com with your order number.'
+                ? 'PayFast has not confirmed this payment yet. You will receive an email as soon as it does. If you were charged and hear nothing within an hour, contact bmavuie@yahoo.com with your order number.'
                 : 'We are waiting for PayFast to confirm your payment. This usually takes a few seconds, and your confirmation email follows straight after.'}
             </p>
           </div>
@@ -342,7 +342,7 @@ export function OrderConfirmation({
                 : `Your banking details are on their way by email. ${reference}`}
             </p>
             <p className="mt-3 text-sm text-black/60">
-              Send your proof of payment to info@bianahairsalon.com. Payment is confirmed in the
+              Send your proof of payment to bmavuie@yahoo.com. Payment is confirmed in the
               studio, and your order is updated from there.
             </p>
           </div>

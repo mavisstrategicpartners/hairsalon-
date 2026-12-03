@@ -162,7 +162,7 @@ export function CheckoutForm({
       >
         <div className="lg:col-span-7">
           <div className="border border-[#c9a84c]/40 bg-white p-8 text-[#070707]">
-            <p className="eyebrow">Delivery via PostNet</p>
+            <p className="eyebrow">Delivery via PEP and Shoprite</p>
             <div className="mt-8 grid gap-6 sm:grid-cols-2">
               {(
                 [

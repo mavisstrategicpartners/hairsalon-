@@ -64,7 +64,7 @@ export default function DeliveryAndCollectionPolicyPage() {
         <p className="text-base leading-relaxed [overflow-wrap:anywhere]">SHYENAS B AND N BEAUTY SALON PTY LTD</p>
         <p className="text-base leading-relaxed [overflow-wrap:anywhere]">Registration number: 2026/636423/07</p>
         <p className="text-base leading-relaxed [overflow-wrap:anywhere]">Business address: 46 Plein Street, corner Hoek Street, Johannesburg, 2000</p>
-        <p className="text-base leading-relaxed [overflow-wrap:anywhere]">Telephone: 083 670 2112 / 076 532 9843</p>
+        <p className="text-base leading-relaxed [overflow-wrap:anywhere]">Telephone: 083 670 2112 / 076 532 9843 / 079 222 8318</p>
         <p className="text-base leading-relaxed [overflow-wrap:anywhere]">Email: bmavuie@yahoo.com</p>
       </section>
 
